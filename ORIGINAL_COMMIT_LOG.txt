@@ -1,0 +1,14 @@
+2928a0c 2026-12-20 docs: add phase task list
+489b95a 2026-12-20 feat(phase1): add strategy plan, code, and STRATEGY artifact
+5eeaad0 2026-12-20 review(phase1): ITERATE - missing MC model systematic, reference table, technique selection, uncited luminosity
+6f1ab5c 2026-12-20 fix(phase1): address reviewer Category A issues
+6d4017d 2026-12-20 chore(phase1): update experiment log after PASS review
+228b128 2026-12-20 fix(phase1): resolve reviewer Category A issues - weighting, blinding, citations
+d9d8f97 2026-12-20 fix(phase2): self‑review ITERATE – missing data‑quality, PDF note, plot lint
+01469ab 2026-12-20 fix(phase2): add data-quality section and PDF smoke-test note
+57c1f84 2026-12-20 self-review(phase2): PASS – schema, data-quality, yields, PDF smoke test, plot lint
+9afa49b 2026-12-21 review(phase1): PASS – placeholders acceptable
+9c9f555 2026-12-21 review(phase3): ITERATE – missing SELECTION.md and other Category A issues
+8db0c08 2026-12-21 fix(phase3): resolve Category A items – generate SELECTION.md, cutflow, yields, closure figure with χ²/ndf, systematic table, figures; verify reproducibility and blinding
+287d7ae 2026-12-23 docs: conclude JFC H4l evaluation and document validation failures
+b58392f 2026-12-23 chore: exclude temporary agent worktrees
